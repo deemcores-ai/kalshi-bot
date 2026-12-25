@@ -23894,3 +23894,11 @@ Total modelable markets evaluated: 0
 [2026-12-25 13:26:39 ET] [WARN] [Discord] HTTP 404: {"message": "Unknown Webhook", "code": 10015}
 [2026-12-25 13:26:39 ET] [WARN] Drawdown stop active — scan aborted
 [2026-12-25 13:26:39 ET] [INFO] Scan job complete
+[2026-12-25 18:01:01 ET] [INFO] Scan job starting
+[2026-12-25 18:01:01 ET] [INFO] Kalshi API key auth OK ✅  balance: $0.10
+[2026-12-25 18:01:01 ET] [INFO] ============================================================
+[2026-12-25 18:01:01 ET] [INFO] Starting market scan
+[2026-12-25 18:01:02 ET] [WARN] [Discord] HTTP 404: {"message": "Unknown Webhook", "code": 10015}
+[2026-12-25 18:01:02 ET] [WARN] [Discord] HTTP 404: {"message": "Unknown Webhook", "code": 10015}
+[2026-12-25 18:01:02 ET] [WARN] Drawdown stop active — scan aborted
+[2026-12-25 18:01:02 ET] [INFO] Scan job complete
