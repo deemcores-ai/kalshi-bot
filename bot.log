@@ -23997,3 +23997,10 @@ Total modelable markets evaluated: 0
 [2026-12-27 21:55:58 ET] [INFO] [Discord] Weekly report sent
 [2026-12-27 21:55:58 ET] [INFO] Weekly review sent
 [2026-12-27 21:55:58 ET] [INFO] Weekly review job complete
+[2026-12-27 22:42:54 ET] [INFO] Weekly review job starting
+[2026-12-27 22:42:55 ET] [INFO] Kalshi API key auth OK ✅  balance: $0.10
+[2026-12-27 22:42:55 ET] [INFO] Running weekly review
+[2026-12-27 22:42:55 ET] [WARN] [Discord] HTTP 404: {"message": "Unknown Webhook", "code": 10015}
+[2026-12-27 22:42:55 ET] [INFO] [Discord] Weekly report sent
+[2026-12-27 22:42:55 ET] [INFO] Weekly review sent
+[2026-12-27 22:42:55 ET] [INFO] Weekly review job complete
